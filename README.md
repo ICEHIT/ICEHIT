@@ -192,7 +192,7 @@ timeline
 
 | 📚 Título | 🏫 Institución | 📅 Año | 🎯 Especialización |
 |-----------|----------------|---------|-------------------|
-| **Ingeniería Informática** | Universidad del Atlántico | 2022-Presente | Desarrollo de Software y Sistemas |
+| **Ingeniería Informática** | Universidad del Atlántico | 2022-2025 | Desarrollo de Software y Sistemas |
 | **Automatización Industrial y Robótica** | Nuestra Señora de los Remedios | 2015-2018 | Programa de Formación Dual |
 | **Instalaciones de Telecomunicaciones** | Centro Integrado Nº1 Santander | 2011-2014 | Fundamentos Técnicos |
 
