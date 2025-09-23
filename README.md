@@ -168,8 +168,8 @@ timeline
 </td>
 <td width="50%">
 
-#### 🤖 **Rol Actual (Agosto 2024-Presente)**
-- **Becario Desarrollador de Microservicios** en NTT DATA
+#### 🤖 **Rol Actual (Julio 2025-Presente)**
+- **Desarrollador de Microservicios** en NTT DATA
 - Desarrollo de **arquitecturas distribuidas**
 - **Microservicios** con tecnologías modernas
 - Aplicación de **metodologías ágiles**
