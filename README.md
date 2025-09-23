@@ -142,7 +142,11 @@ timeline
                  : ASTI (vía Zemsania)
                  : Sistemas de Vehículos Autónomos
     
-    Agosto 2024-Presente : Becario Desarrollador
+    Agosto 2024- Julio 2025 : Becario Desarrollador
+                         : NTT DATA
+                         : Desarrollo de Microservicios
+
+    Juilio 2025- Actualmente : Junior Engenieer
                          : NTT DATA
                          : Desarrollo de Microservicios
 ```
